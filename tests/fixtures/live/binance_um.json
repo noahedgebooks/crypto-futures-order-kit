@@ -1,0 +1,561 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "baseAsset": "BTC",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "50"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "ETHUSDT",
+    "baseAsset": "ETH",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "SOLUSDT",
+    "baseAsset": "SOL",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "ADAUSDT",
+    "baseAsset": "ADA",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "XRPUSDT",
+    "baseAsset": "XRP",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "baseAsset": "DOGE",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "INDEXUSDT",
+    "baseAsset": "INDEX",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "INDEX",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "STOCKUSDT",
+    "baseAsset": "STOCK",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "STOCK",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "PREUSDT",
+    "baseAsset": "PRE",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "TRADIFI_PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "USDCUSDT",
+    "baseAsset": "USDC",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDC",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "HALTUSDT",
+    "baseAsset": "HALT",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "BREAK",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "DELUSDT",
+    "baseAsset": "DEL",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 1800000000000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "RISKUSDT",
+    "baseAsset": "RISK",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      },
+      {
+        "filterType": "POSITION_RISK_CONTROL",
+        "positionControlSide": "BOTH"
+      }
+    ]
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "baseAsset": "1000PEPE",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "5"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  },
+  {
+    "symbol": "HIGHMINUSDT",
+    "baseAsset": "HIGHMIN",
+    "quoteAsset": "USDT",
+    "marginAsset": "USDT",
+    "contractType": "PERPETUAL",
+    "underlyingType": "COIN",
+    "status": "TRADING",
+    "deliveryDate": 4133404800000,
+    "filters": [
+      {
+        "filterType": "LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "MARKET_LOT_SIZE",
+        "stepSize": "0.001",
+        "minQty": "0.001",
+        "maxQty": "100"
+      },
+      {
+        "filterType": "PRICE_FILTER",
+        "tickSize": "0.01"
+      },
+      {
+        "filterType": "MIN_NOTIONAL",
+        "notional": "50"
+      },
+      {
+        "filterType": "PERCENT_PRICE",
+        "multiplierUp": "1.03",
+        "multiplierDown": "0.97"
+      }
+    ]
+  }
+]

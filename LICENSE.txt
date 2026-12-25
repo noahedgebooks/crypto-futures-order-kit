@@ -1,0 +1,39 @@
+Noah Edge Crypto Futures Order Kit — Access License (2026-12-25)
+
+1. Who may run the kit. Anyone may download the kit, read it and share unmodified copies. Running it, Paper and Demo included, is only for
+   people who do not live in South Korea, the United States or the United Kingdom, who live where the exchange offers its service, and who
+   have reached that exchange's minimum age. Paper and Demo (practice without real money) need no license file. Dry run (reads a real account,
+   sends no order) and Live (real orders) also need a valid personal license file issued by Noah Edge. The license file lists one exchange,
+   the account UIDs (account numbers) it covers, a holder alias and an end date.
+
+2. What a license holder may do. While the license file is valid, a holder who meets section 1 may run every mode of the kit, and
+   change it for their own use, on the exchange and accounts the license file lists. This permission is personal, non-exclusive, non-transferable and can be withdrawn.
+
+3. What nobody may do.
+   - Share or publish a license file, or use someone else's.
+   - Remove, weaken or bypass the access check, or share, sell or publish a copy in which it is removed or weakened.
+   - Replace Noah Edge's license key, access check or referral links with anyone else's, or share, sell or publish such a copy.
+   - Run Dry run or Live for an account a license file does not list.
+   - Sell the kit, or use it to run trading for other people or as a paid service.
+   - Use the kit where the exchange, or the law that applies to you, does not allow it.
+
+4. Access requirements for Dry run and Live. The account the kit trades must have been opened through Noah Edge's referral link or code (on Binance, the
+   code NOAHEDGE) and must have made one trade of any size. Under the exchange's referral program, Noah Edge receives a share of that
+   account's trading fees for as long as the exchange's program pays, including after your access ends, and on some exchanges you
+   receive a fee discount. The current rates for each exchange are listed in docs/ACCESS.md. The kit itself costs nothing.
+
+5. No advice, no warranty, no liability. The kit is educational software. It is not investment, legal or tax advice. It comes "as is",
+   without any warranty. Trading leveraged derivatives can lose more than you deposit. Past results do not guarantee
+   future results. To the extent the law allows, Noah Edge is not liable for any loss, including trading losses, missed trades, exchange
+   or software failures, or positions left open when the access check fails. You are responsible for your trades, your keys and your
+   taxes.
+
+6. Not affiliated. The kit is independent. It is not affiliated with, endorsed or sponsored by Binance, Bybit, OKX or Bitget.
+
+7. Your data. To check your request and manage your access, Noah Edge keeps the exchange name, UIDs, holder alias, country and contact
+   address you send, only while your access lasts and for up to 30 days after it ends, or less on request. The program itself sends nothing to Noah
+   Edge.
+
+8. End. A holder's permission to run Dry run and Live ends at the end date in the license file, when the holder breaks these terms, or when Noah
+   Edge ends the program. When it ends, stop running these modes and delete the license file. Noah Edge may issue a new license file on
+   request.

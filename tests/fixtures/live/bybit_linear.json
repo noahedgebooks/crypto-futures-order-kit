@@ -1,0 +1,362 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "baseCoin": "BTC",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "ETHUSDT",
+    "baseCoin": "ETH",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "SOLUSDT",
+    "baseCoin": "SOL",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "ADAUSDT",
+    "baseCoin": "ADA",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "XRPUSDT",
+    "baseCoin": "XRP",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "baseCoin": "DOGE",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "INDEXUSDT",
+    "baseCoin": "INDEX",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "stocks",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "STOCKUSDT",
+    "baseCoin": "STOCK",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "stocks",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "PREUSDT",
+    "baseCoin": "PRE",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": true,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "USDCUSDT",
+    "baseCoin": "USDC",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDC",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "HALTUSDT",
+    "baseCoin": "HALT",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Settling",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "DELUSDT",
+    "baseCoin": "DEL",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "1800000000000",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "RISKUSDT",
+    "baseCoin": "RISK",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "1800000000000",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "1000PEPEUSDT",
+    "baseCoin": "1000PEPE",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  },
+  {
+    "symbol": "HIGHMINUSDT",
+    "baseCoin": "HIGHMIN",
+    "quoteCoin": "USDT",
+    "settleCoin": "USDT",
+    "contractType": "LinearPerpetual",
+    "status": "Trading",
+    "isPreListing": false,
+    "symbolType": "",
+    "deliveryTime": "0",
+    "lotSizeFilter": {
+      "qtyStep": "0.001",
+      "minOrderQty": "0.001",
+      "maxMktOrderQty": "100",
+      "minNotionalValue": "5"
+    },
+    "priceFilter": {
+      "tickSize": "0.01"
+    },
+    "riskParameters": {
+      "priceLimitRatioX": "0.01",
+      "priceLimitRatioY": "0.02"
+    }
+  }
+]

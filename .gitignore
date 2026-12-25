@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+state/
+live_state/
+*.part
+license.json
